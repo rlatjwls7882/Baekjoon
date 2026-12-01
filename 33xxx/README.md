@@ -47,6 +47,7 @@
 | [33520](https://www.acmicpc.net/problem/33520) | 초코바 만들기 | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [C++](./33520/33520.cpp) |
 | [33526](https://www.acmicpc.net/problem/33526) | Anti-Fan Death | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./33526/33526.cpp) |
 | [33528](https://www.acmicpc.net/problem/33528) | Alphabetic Shift | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [C++](./33528/33528.cpp) |
+| [33533](https://www.acmicpc.net/problem/33533) | Floor Price Calculator | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [C++](./33533/33533.cpp) |
 | [33534](https://www.acmicpc.net/problem/33534) | Hungry Wolves | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [C++](./33534/33534.cpp) |
 | [33538](https://www.acmicpc.net/problem/33538) | Crawling | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [C++](./33538/33538.cpp) |
 | [33541](https://www.acmicpc.net/problem/33541) | 2025는 무엇이 특별할까? | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [C++](./33541/33541.cpp) |
@@ -59,6 +60,7 @@
 | [33575](https://www.acmicpc.net/problem/33575) | 시간표 | <img alt="Silver 4" src="../assets/7.svg" height="24"> | [C++](./33575/33575.cpp) |
 | [33612](https://www.acmicpc.net/problem/33612) | 피갤컵 | <img alt="Bronze 5" src="../assets/1.svg" height="24"> | [C++](./33612/33612.cpp) |
 | [33613](https://www.acmicpc.net/problem/33613) | 나이트의 이동 | <img alt="Silver 3" src="../assets/8.svg" height="24"> | [C++](./33613/33613.cpp) |
+| [33614](https://www.acmicpc.net/problem/33614) | 2^3은? | <img alt="Gold 5" src="../assets/11.svg" height="24"> | [C++](./33614/33614.cpp) |
 | [33622](https://www.acmicpc.net/problem/33622) | 새치기하지 마!!! | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [C++](./33622/33622.cpp) |
 | [33631](https://www.acmicpc.net/problem/33631) | 1교시: 가정 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [C++](./33631/33631.cpp) |
 | [33651](https://www.acmicpc.net/problem/33651) | Vandalism | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [C++](./33651/33651.cpp) |

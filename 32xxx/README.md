@@ -176,6 +176,7 @@
 | [32822](https://www.acmicpc.net/problem/32822) | 행렬 게임 | <img alt="Silver 4" src="../assets/7.svg" height="24"> | [C++](./32822/32822.cpp) |
 | [32830](https://www.acmicpc.net/problem/32830) | Cards Flipping | <img alt="Platinum 5" src="../assets/16.svg" height="24"> | [C++](./32830/32830.cpp) |
 | [32834](https://www.acmicpc.net/problem/32834) | Pair Sorting | <img alt="Platinum 3" src="../assets/18.svg" height="24"> | [C++](./32834/32834.cpp) |
+| [32840](https://www.acmicpc.net/problem/32840) | Triangle | <img alt="Gold 2" src="../assets/14.svg" height="24"> | [C++](./32840/32840.cpp) |
 | [32860](https://www.acmicpc.net/problem/32860) | 수수수수퍼노바 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [C++](./32860/32860.cpp) |
 | [32861](https://www.acmicpc.net/problem/32861) | 순열 복원 | <img alt="Silver 3" src="../assets/8.svg" height="24"> | [C++](./32861/32861.cpp) |
 | [32864](https://www.acmicpc.net/problem/32864) | 지나칠 수 없는 지하철 게임 | <img alt="Silver 1" src="../assets/10.svg" height="24"> | [C++](./32864/32864.cpp) |

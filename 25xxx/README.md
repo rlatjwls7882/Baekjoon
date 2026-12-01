@@ -70,6 +70,7 @@
 | [25391](https://www.acmicpc.net/problem/25391) | 특별상 | <img alt="Gold 5" src="../assets/11.svg" height="24"> | [C++](./25391/25391.cpp) |
 | [25393](https://www.acmicpc.net/problem/25393) | 교집합 만들기 | <img alt="Gold 5" src="../assets/11.svg" height="24"> | [C++](./25393/25393.cpp) |
 | [25400](https://www.acmicpc.net/problem/25400) | 제자리 | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [C++](./25400/25400.cpp) |
+| [25401](https://www.acmicpc.net/problem/25401) | 카드 바꾸기 | <img alt="Gold 5" src="../assets/11.svg" height="24"> | [C++](./25401/25401.cpp) |
 | [25416](https://www.acmicpc.net/problem/25416) | 빠른 숫자 탐색 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./25416/25416.cpp) |
 | [25418](https://www.acmicpc.net/problem/25418) | 정수 a를 k로 만들기 | <img alt="Silver 3" src="../assets/8.svg" height="24"> | [Java](./25418/25418.java) |
 | [25425](https://www.acmicpc.net/problem/25425) | 운동회 | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [Java](./25425/25425.java) |

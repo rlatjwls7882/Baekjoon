@@ -159,8 +159,10 @@
 | [17608](https://www.acmicpc.net/problem/17608) | 막대기 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./17608/17608.java) |
 | [17609](https://www.acmicpc.net/problem/17609) | 회문 | <img alt="Gold 5" src="../assets/11.svg" height="24"> | [C++](./17609/17609.cpp) |
 | [17610](https://www.acmicpc.net/problem/17610) | 양팔저울 | <img alt="Silver 1" src="../assets/10.svg" height="24"> | [C++](./17610/17610.cpp) |
+| [17612](https://www.acmicpc.net/problem/17612) | 쇼핑몰 | <img alt="Gold 2" src="../assets/14.svg" height="24"> | [C++](./17612/17612.cpp) |
 | [17614](https://www.acmicpc.net/problem/17614) | 369 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./17614/17614.java) |
 | [17615](https://www.acmicpc.net/problem/17615) | 볼 모으기 | <img alt="Silver 1" src="../assets/10.svg" height="24"> | [C++](./17615/17615.cpp) |
+| [17616](https://www.acmicpc.net/problem/17616) | 등수 찾기 | <img alt="Gold 3" src="../assets/13.svg" height="24"> | [C++](./17616/17616.cpp) |
 | [17618](https://www.acmicpc.net/problem/17618) | 신기한 수 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./17618/17618.java) |
 | [17626](https://www.acmicpc.net/problem/17626) | Four Squares | <img alt="Silver 3" src="../assets/8.svg" height="24"> | [Java](./17626/17626.java) |
 | [17689](https://www.acmicpc.net/problem/17689) | Candies | <img alt="Diamond 4" src="../assets/22.svg" height="24"> | [C++](./17689/17689.cpp) |
