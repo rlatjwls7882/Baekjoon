@@ -252,6 +252,7 @@
 | [02592](https://www.acmicpc.net/problem/2592) | 대표값 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./02592/02592.java) |
 | [02594](https://www.acmicpc.net/problem/2594) | 놀이공원 | <img alt="Silver 3" src="../assets/8.svg" height="24"> | [C++](./02594/02594.cpp) |
 | [02596](https://www.acmicpc.net/problem/2596) | 비밀편지 | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [Java](./02596/02596.java) |
+| [02597](https://www.acmicpc.net/problem/2597) | 줄자접기 | <img alt="Silver 3" src="../assets/8.svg" height="24"> | [C++](./02597/02597.cpp) |
 | [02605](https://www.acmicpc.net/problem/2605) | 줄 세우기 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./02605/02605.java) |
 | [02606](https://www.acmicpc.net/problem/2606) | 바이러스 | <img alt="Silver 3" src="../assets/8.svg" height="24"> | [Java](./02606/02606.java) |
 | [02607](https://www.acmicpc.net/problem/2607) | 비슷한 단어 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./02607/02607.cpp) |

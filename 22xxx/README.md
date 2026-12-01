@@ -42,6 +42,7 @@
 | [22351](https://www.acmicpc.net/problem/22351) | 수학은 체육과목 입니다 3 | <img alt="Silver 4" src="../assets/7.svg" height="24"> | [C++](./22351/22351.cpp) |
 | [22352](https://www.acmicpc.net/problem/22352) | 항체 인식 | <img alt="Gold 5" src="../assets/11.svg" height="24"> | [C++](./22352/22352.cpp) |
 | [22355](https://www.acmicpc.net/problem/22355) | 말뚝 | <img alt="Platinum 1" src="../assets/20.svg" height="24"> | [C++](./22355/22355.cpp) |
+| [22358](https://www.acmicpc.net/problem/22358) | 스키장 | <img alt="Gold 2" src="../assets/14.svg" height="24"> | [C++](./22358/22358.cpp) |
 | [22361](https://www.acmicpc.net/problem/22361) | nmマス計算 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./22361/22361.java) |
 | [22380](https://www.acmicpc.net/problem/22380) | 割り勘 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./22380/22380.java) |
 | [22388](https://www.acmicpc.net/problem/22388) | 改元 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./22388/22388.java) |
