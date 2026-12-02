@@ -122,6 +122,7 @@
 | [24568](https://www.acmicpc.net/problem/24568) | Cupcake Party | <img alt="Bronze 5" src="../assets/1.svg" height="24"> | [C](./24568/24568.c) |
 | [24569](https://www.acmicpc.net/problem/24569) | Fergusonball Ratings | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./24569/24569.java) |
 | [24578](https://www.acmicpc.net/problem/24578) | Ultimate Binary Watch | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./24578/24578.java) |
+| [24584](https://www.acmicpc.net/problem/24584) | Subprime | <img alt="Silver 1" src="../assets/10.svg" height="24"> | [C++](./24584/24584.cpp) |
 | [24597](https://www.acmicpc.net/problem/24597) | Reversibly Cyclic Strings | <img alt="Gold 4" src="../assets/12.svg" height="24"> | [C++](./24597/24597.cpp) |
 | [24603](https://www.acmicpc.net/problem/24603) | Scaling Recipe | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./24603/24603.java) |
 | [24606](https://www.acmicpc.net/problem/24606) | Double Password | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./24606/24606.java) |

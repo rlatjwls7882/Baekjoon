@@ -56,6 +56,7 @@
 | [32279](https://www.acmicpc.net/problem/32279) | 수열의 비밀 (Easy) | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [C++](./32279/32279.cpp) |
 | [32280](https://www.acmicpc.net/problem/32280) | 지각생 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [C++](./32280/32280.cpp) |
 | [32281](https://www.acmicpc.net/problem/32281) | 유리구슬 (Glass Bead) | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [C++](./32281/32281.cpp) |
+| [32284](https://www.acmicpc.net/problem/32284) | 오늘부터 우리는 (Me gustas tu) | <img alt="Silver 3" src="../assets/8.svg" height="24"> | [C++](./32284/32284.cpp) |
 | [32288](https://www.acmicpc.net/problem/32288) | 바코드 닉네임 | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [Java](./32288/32288.java) |
 | [32289](https://www.acmicpc.net/problem/32289) | Max-Queen | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [C++](./32289/32289.cpp) |
 | [32290](https://www.acmicpc.net/problem/32290) | MEX vs OR | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [C++](./32290/32290.cpp) |
