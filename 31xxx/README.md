@@ -148,6 +148,7 @@
 | [31845](https://www.acmicpc.net/problem/31845) | 카드 교환 | <img alt="Silver 3" src="../assets/8.svg" height="24"> | [C++](./31845/31845.cpp) |
 | [31848](https://www.acmicpc.net/problem/31848) | 엉성한 도토리 분류기 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./31848/31848.cpp) |
 | [31859](https://www.acmicpc.net/problem/31859) | SMUPC NAME | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [C++](./31859/31859.cpp) |
+| [31860](https://www.acmicpc.net/problem/31860) | 열심히 일하는 중 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./31860/31860.cpp) |
 | [31866](https://www.acmicpc.net/problem/31866) | 손가락 게임 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [C++](./31866/31866.cpp) |
 | [31867](https://www.acmicpc.net/problem/31867) | 홀짝홀짝 | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [C++](./31867/31867.cpp) |
 | [31868](https://www.acmicpc.net/problem/31868) | 수박 게임 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [C++](./31868/31868.cpp) |
