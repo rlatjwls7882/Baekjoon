@@ -42,4 +42,4 @@
 
 ## 풀이 추가
 
-코드를 `01xxx/01000/01000.cpp` 형식으로 저장하고 [problems.json](./problems.json)에 제목과 난이도를 추가합니다. `python3 update_README.py`로 목록을 갱신합니다.
+코드를 `01xxx/01000/01000.cpp` 형식으로 저장하고 [problems.json](./problems.json)에 제목과 난이도를 추가합니다. `python3 update_README.py --bucket 01xxx`로 해당 번호 구간과 루트의 집계를 갱신합니다.
