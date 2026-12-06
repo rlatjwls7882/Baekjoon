@@ -141,6 +141,7 @@
 | [32710](https://www.acmicpc.net/problem/32710) | 구구단표 | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [C++](./32710/32710.cpp) |
 | [32711](https://www.acmicpc.net/problem/32711) | 홀수로 나눠라! 짝수로 나눠라! | <img alt="Silver 3" src="../assets/8.svg" height="24"> | [C++](./32711/32711.cpp) |
 | [32712](https://www.acmicpc.net/problem/32712) | 다이얼 룰렛 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./32712/32712.cpp) |
+| [32713](https://www.acmicpc.net/problem/32713) | 숫자 POP | <img alt="Silver 3" src="../assets/8.svg" height="24"> | [C++](./32713/32713.cpp) |
 | [32714](https://www.acmicpc.net/problem/32714) | 방벽 게임 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./32714/32714.cpp) |
 | [32715](https://www.acmicpc.net/problem/32715) | 십자 찾기 | <img alt="Gold 5" src="../assets/11.svg" height="24"> | [C++](./32715/32715.cpp) |
 | [32722](https://www.acmicpc.net/problem/32722) | Juta teekond | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [Python](./32722/32722.py) |
