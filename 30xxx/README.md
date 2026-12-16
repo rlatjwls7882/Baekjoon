@@ -58,8 +58,11 @@
 | [30314](https://www.acmicpc.net/problem/30314) | Just a Joystick | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./30314/30314.java) |
 | [30315](https://www.acmicpc.net/problem/30315) | King's Keep | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./30315/30315.java) |
 | [30319](https://www.acmicpc.net/problem/30319) | Advance to Taoyuan Regional | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [Java](./30319/30319.java) |
+| [30320](https://www.acmicpc.net/problem/30320) | Better Chance | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [C++](./30320/30320.cpp) |
+| [30321](https://www.acmicpc.net/problem/30321) | Cutting into Monotone Increasing Sequence | <img alt="Gold 1" src="../assets/15.svg" height="24"> | [C++](./30321/30321.cpp) |
 | [30328](https://www.acmicpc.net/problem/30328) | Java Warriors | <img alt="Bronze 5" src="../assets/1.svg" height="24"> | [Java](./30328/30328.java) |
 | [30329](https://www.acmicpc.net/problem/30329) | Kick | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./30329/30329.java) |
+| [30330](https://www.acmicpc.net/problem/30330) | Location, Location, Location | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./30330/30330.cpp) |
 | [30348](https://www.acmicpc.net/problem/30348) | Telefonai | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./30348/30348.java) |
 | [30349](https://www.acmicpc.net/problem/30349) | Taikinys | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [C++](./30349/30349.cpp) |
 | [30366](https://www.acmicpc.net/problem/30366) | Roller Coaster | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./30366/30366.java) |

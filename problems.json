@@ -19595,6 +19595,14 @@
     "title": "Advance to Taoyuan Regional",
     "level": 2
   },
+  "30320": {
+    "title": "Better Chance",
+    "level": 6
+  },
+  "30321": {
+    "title": "Cutting into Monotone Increasing Sequence",
+    "level": 15
+  },
   "30328": {
     "title": "Java Warriors",
     "level": 1
@@ -19602,6 +19610,10 @@
   "30329": {
     "title": "Kick",
     "level": 3
+  },
+  "30330": {
+    "title": "Location, Location, Location",
+    "level": 9
   },
   "30348": {
     "title": "Telefonai",
