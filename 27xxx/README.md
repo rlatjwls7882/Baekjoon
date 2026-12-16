@@ -23,6 +23,7 @@
 | [27172](https://www.acmicpc.net/problem/27172) | 수 나누기 게임 | <img alt="Gold 4" src="../assets/12.svg" height="24"> | [C++](./27172/27172.cpp) |
 | [27182](https://www.acmicpc.net/problem/27182) | Rain Diary | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [Java](./27182/27182.java) |
 | [27194](https://www.acmicpc.net/problem/27194) | Meeting Near the Fountain | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./27194/27194.java) |
+| [27211](https://www.acmicpc.net/problem/27211) | 도넛 행성 | <img alt="Silver 1" src="../assets/10.svg" height="24"> | [C++](./27211/27211.cpp) |
 | [27213](https://www.acmicpc.net/problem/27213) | Граничные клетки | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [Java](./27213/27213.java) |
 | [27214](https://www.acmicpc.net/problem/27214) | Сетка | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Python](./27214/27214.py) |
 | [27215](https://www.acmicpc.net/problem/27215) | Непохожие числа | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [C++](./27215/27215.cpp) |
