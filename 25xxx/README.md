@@ -111,6 +111,7 @@
 | [25629](https://www.acmicpc.net/problem/25629) | 홀짝 수열 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./25629/25629.java) |
 | [25630](https://www.acmicpc.net/problem/25630) | 팰린드롬 소떡소떡 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./25630/25630.java) |
 | [25631](https://www.acmicpc.net/problem/25631) | 마트료시카 합치기 | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [Java](./25631/25631.java) |
+| [25634](https://www.acmicpc.net/problem/25634) | 전구 상태 뒤집기 | <img alt="Gold 5" src="../assets/11.svg" height="24"> | [C++](./25634/25634.cpp) |
 | [25640](https://www.acmicpc.net/problem/25640) | MBTI | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [C](./25640/25640.c) |
 | [25641](https://www.acmicpc.net/problem/25641) | 균형 잡힌 소떡소떡 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./25641/25641.java) |
 | [25642](https://www.acmicpc.net/problem/25642) | 젓가락 게임 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./25642/25642.java) |
