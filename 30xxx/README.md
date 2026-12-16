@@ -18,6 +18,7 @@
 | [30020](https://www.acmicpc.net/problem/30020) | 치즈버거 만들기 2 | <img alt="Silver 4" src="../assets/7.svg" height="24"> | [C++](./30020/30020.cpp) |
 | [30021](https://www.acmicpc.net/problem/30021) | 순열 선물하기 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./30021/30021.cpp) |
 | [30022](https://www.acmicpc.net/problem/30022) | 행사 준비 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [Java](./30022/30022.java) |
+| [30024](https://www.acmicpc.net/problem/30024) | 옥수수밭 | <img alt="Gold 4" src="../assets/12.svg" height="24"> | [C++](./30024/30024.cpp) |
 | [30030](https://www.acmicpc.net/problem/30030) | 스위트콘 가격 구하기 | <img alt="Bronze 5" src="../assets/1.svg" height="24"> | [Java](./30030/30030.java) |
 | [30031](https://www.acmicpc.net/problem/30031) | 지폐 세기 | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [Java](./30031/30031.java) |
 | [30032](https://www.acmicpc.net/problem/30032) | 알파벳 뒤집기 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./30032/30032.java) |
