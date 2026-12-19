@@ -131,6 +131,7 @@
 | [10769](https://www.acmicpc.net/problem/10769) | 행복한지 슬픈지 | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [Java](./10769/10769.java) |
 | [10773](https://www.acmicpc.net/problem/10773) | 제로 | <img alt="Silver 4" src="../assets/7.svg" height="24"> | [C++](./10773/10773.cpp) [Java](./10773/10773.java) |
 | [10775](https://www.acmicpc.net/problem/10775) | 공항 | <img alt="Gold 2" src="../assets/14.svg" height="24"> | [C++](./10775/10775.cpp) |
+| [10784](https://www.acmicpc.net/problem/10784) | Amalgamated Artichokes | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [C++](./10784/10784.cpp) |
 | [10797](https://www.acmicpc.net/problem/10797) | 10부제 | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [C](./10797/10797.c) |
 | [10798](https://www.acmicpc.net/problem/10798) | 세로읽기 | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [Java](./10798/10798.java) |
 | [10799](https://www.acmicpc.net/problem/10799) | 쇠막대기 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [Java](./10799/10799.java) |
