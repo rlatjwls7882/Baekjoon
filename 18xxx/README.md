@@ -41,6 +41,7 @@
 | [18229](https://www.acmicpc.net/problem/18229) | 내가 살게, 아냐 내가 살게 | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [Java](./18229/18229.java) |
 | [18231](https://www.acmicpc.net/problem/18231) | 파괴된 도시 | <img alt="Gold 5" src="../assets/11.svg" height="24"> | [C++](./18231/18231.cpp) |
 | [18232](https://www.acmicpc.net/problem/18232) | 텔레포트 정거장 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./18232/18232.cpp) |
+| [18234](https://www.acmicpc.net/problem/18234) | 당근 훔쳐 먹기 | <img alt="Gold 3" src="../assets/13.svg" height="24"> | [C++](./18234/18234.cpp) |
 | [18238](https://www.acmicpc.net/problem/18238) | ZOAC 2 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./18238/18238.java) |
 | [18242](https://www.acmicpc.net/problem/18242) | 네모네모 시력검사 | <img alt="Silver 4" src="../assets/7.svg" height="24"> | [C++](./18242/18242.cpp) |
 | [18245](https://www.acmicpc.net/problem/18245) | 이상한 나라의 암호 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./18245/18245.java) |
