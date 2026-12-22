@@ -81,6 +81,7 @@
 | [20410](https://www.acmicpc.net/problem/20410) | 추첨상 사수 대작전! (Easy) | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./20410/20410.java) |
 | [20420](https://www.acmicpc.net/problem/20420) | 화살표 미로 (Normal) | <img alt="Gold 1" src="../assets/15.svg" height="24"> | [C++](./20420/20420.cpp) |
 | [20436](https://www.acmicpc.net/problem/20436) | ZOAC 3 | <img alt="Silver 4" src="../assets/7.svg" height="24"> | [C++](./20436/20436.cpp) |
+| [20437](https://www.acmicpc.net/problem/20437) | 문자열 게임 2 | <img alt="Gold 5" src="../assets/11.svg" height="24"> | [C++](./20437/20437.cpp) |
 | [20473](https://www.acmicpc.net/problem/20473) | Гостиница | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./20473/20473.java) |
 | [20490](https://www.acmicpc.net/problem/20490) | Рыцарский щит | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [C++](./20490/20490.cpp) |
 | [20492](https://www.acmicpc.net/problem/20492) | 세금 | <img alt="Bronze 5" src="../assets/1.svg" height="24"> | [C](./20492/20492.c) |

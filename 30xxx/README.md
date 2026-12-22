@@ -42,6 +42,7 @@
 | [30189](https://www.acmicpc.net/problem/30189) | 경우의 수의 합 | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [C++](./30189/30189.cpp) |
 | [30204](https://www.acmicpc.net/problem/30204) | 병영외 급식 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./30204/30204.java) |
 | [30205](https://www.acmicpc.net/problem/30205) | 전역 임무 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [Java](./30205/30205.java) |
+| [30206](https://www.acmicpc.net/problem/30206) | 차량 배치 | <img alt="Gold 4" src="../assets/12.svg" height="24"> | [C++](./30206/30206.cpp) |
 | [30214](https://www.acmicpc.net/problem/30214) | An Easy-Peasy Problem | <img alt="Bronze 5" src="../assets/1.svg" height="24"> | [Java](./30214/30214.java) |
 | [30215](https://www.acmicpc.net/problem/30215) | Age Expression | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./30215/30215.java) |
 | [30216](https://www.acmicpc.net/problem/30216) | Increasing Sublist | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./30216/30216.java) |

@@ -61,6 +61,7 @@
 | [31450](https://www.acmicpc.net/problem/31450) | Everyone is a winner | <img alt="Bronze 5" src="../assets/1.svg" height="24"> | [Java](./31450/31450.java) |
 | [31458](https://www.acmicpc.net/problem/31458) | !!초콜릿 중독 주의!! | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./31458/31458.java) |
 | [31460](https://www.acmicpc.net/problem/31460) | 초콜릿과 11과 팰린드롬 | <img alt="Silver 4" src="../assets/7.svg" height="24"> | [C++](./31460/31460.cpp) |
+| [31462](https://www.acmicpc.net/problem/31462) | 삼각 초콜릿 포장 (Sweet) | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./31462/31462.cpp) |
 | [31472](https://www.acmicpc.net/problem/31472) | 갈래의 색종이 자르기 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./31472/31472.java) |
 | [31473](https://www.acmicpc.net/problem/31473) | 하늘과 핑크 | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [Java](./31473/31473.java) |
 | [31482](https://www.acmicpc.net/problem/31482) | Card game | <img alt="Platinum 5" src="../assets/16.svg" height="24"> | [C++](./31482/31482.cpp) |
