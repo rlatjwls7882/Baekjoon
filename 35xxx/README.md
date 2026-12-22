@@ -8,10 +8,13 @@
 | --- | --- | --- | --- |
 | [35030](https://www.acmicpc.net/problem/35030) | 2026년이 기대되는 이유 | <img alt="Silver 1" src="../assets/10.svg" height="24"> | [C++](./35030/35030.cpp) |
 | [35052](https://www.acmicpc.net/problem/35052) | 끝내주는 분할 | <img alt="Platinum 5" src="../assets/16.svg" height="24"> | [C++](./35052/35052.cpp) |
+| [35076](https://www.acmicpc.net/problem/35076) | Erratic Lights | — | [C++](./35076/35076.cpp) |
 | [35077](https://www.acmicpc.net/problem/35077) | Fair Share | — | [C++](./35077/35077.cpp) |
 | [35097](https://www.acmicpc.net/problem/35097) | 2025 | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [C++](./35097/35097.cpp) |
 | [35106](https://www.acmicpc.net/problem/35106) | 릴레이 가위바위보 게임 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [C++](./35106/35106.cpp) |
 | [35112](https://www.acmicpc.net/problem/35112) | 으악그래프 | <img alt="Gold 5" src="../assets/11.svg" height="24"> | [C++](./35112/35112.cpp) |
+| [35122](https://www.acmicpc.net/problem/35122) | Decompose and Concatenate | — | [C++](./35122/35122.cpp) |
+| [35126](https://www.acmicpc.net/problem/35126) | U-Shaped Panels | — | [C++](./35126/35126.cpp) |
 | [35143](https://www.acmicpc.net/problem/35143) | $2026$ | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [C++](./35143/35143.cpp) |
 | [35146](https://www.acmicpc.net/problem/35146) | $02493$ | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [C++](./35146/35146.cpp) |
 | [35149](https://www.acmicpc.net/problem/35149) | NEMODEMIC | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [C++](./35149/35149.cpp) |

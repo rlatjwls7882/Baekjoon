@@ -18439,6 +18439,34 @@
     "title": "영역 색칠",
     "level": 9
   },
+  "28040": {
+    "title": "Asking for Money",
+    "level": null
+  },
+  "28042": {
+    "title": "City Folding",
+    "level": null
+  },
+  "28043": {
+    "title": "Daily Trips",
+    "level": null
+  },
+  "28044": {
+    "title": "Empty Squares",
+    "level": null
+  },
+  "28047": {
+    "title": "Horse Race",
+    "level": null
+  },
+  "28048": {
+    "title": "Italian Calzone & Pasta Corner",
+    "level": null
+  },
+  "28052": {
+    "title": "Maze in Bolt",
+    "level": null
+  },
   "28061": {
     "title": "레몬 따기",
     "level": 3
@@ -21091,13 +21119,53 @@
     "title": "Animal Farm",
     "level": 3
   },
+  "32450": {
+    "title": "Business Magic",
+    "level": null
+  },
+  "32452": {
+    "title": "Disbursement on Quarantine Policy",
+    "level": null
+  },
+  "32453": {
+    "title": "Effcient Slabstones Rearrangement",
+    "level": null
+  },
+  "32454": {
+    "title": "Fibonacci Lucky Numbers",
+    "level": null
+  },
+  "32457": {
+    "title": "In Search of the Lost Array",
+    "level": null
+  },
   "32458": {
     "title": "Just Round Down",
     "level": 1
   },
+  "32459": {
+    "title": "Kingdom’s Development Plan",
+    "level": null
+  },
   "32477": {
     "title": "Alien Attack 2",
     "level": 9
+  },
+  "32478": {
+    "title": "Bookshelf Bottleneck",
+    "level": null
+  },
+  "32480": {
+    "title": "Dark Alley",
+    "level": null
+  },
+  "32485": {
+    "title": "Interference",
+    "level": null
+  },
+  "32489": {
+    "title": "Musical Mending",
+    "level": null
   },
   "32497": {
     "title": "Bikes and Barricades",
@@ -21151,8 +21219,16 @@
     "title": "Amalgram",
     "level": 3
   },
+  "32565": {
+    "title": "Finding Suspicious Proteins",
+    "level": null
+  },
   "32566": {
     "title": "Word Search",
+    "level": null
+  },
+  "32571": {
+    "title": "Leg Day",
     "level": null
   },
   "32585": {
@@ -22471,6 +22547,10 @@
     "title": "Twin Guardians",
     "level": 6
   },
+  "34586": {
+    "title": "One-Way Abyss",
+    "level": null
+  },
   "34587": {
     "title": "Palindromic Distance",
     "level": 13
@@ -22478,6 +22558,18 @@
   "34588": {
     "title": "Explosive Slabstones Rearrangement",
     "level": 15
+  },
+  "34593": {
+    "title": "Gas Station",
+    "level": null
+  },
+  "34594": {
+    "title": "Move Stone",
+    "level": null
+  },
+  "34595": {
+    "title": "Stapler",
+    "level": null
   },
   "34619": {
     "title": "소대 배정",
@@ -22851,6 +22943,10 @@
     "title": "끝내주는 분할",
     "level": 16
   },
+  "35076": {
+    "title": "Erratic Lights",
+    "level": null
+  },
   "35077": {
     "title": "Fair Share",
     "level": null
@@ -22866,6 +22962,14 @@
   "35112": {
     "title": "으악그래프",
     "level": 11
+  },
+  "35122": {
+    "title": "Decompose and Concatenate",
+    "level": null
+  },
+  "35126": {
+    "title": "U-Shaped Panels",
+    "level": null
   },
   "35143": {
     "title": "$2026$",

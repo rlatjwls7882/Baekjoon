@@ -121,8 +121,12 @@
 | [34563](https://www.acmicpc.net/problem/34563) | 궁핍한 모그 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [C++](./34563/34563.cpp) |
 | [34584](https://www.acmicpc.net/problem/34584) | Take It or Double It | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [C++](./34584/34584.cpp) |
 | [34585](https://www.acmicpc.net/problem/34585) | Twin Guardians | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [C++](./34585/34585.cpp) |
+| [34586](https://www.acmicpc.net/problem/34586) | One-Way Abyss | — | [C++](./34586/34586.cpp) |
 | [34587](https://www.acmicpc.net/problem/34587) | Palindromic Distance | <img alt="Gold 3" src="../assets/13.svg" height="24"> | [C++](./34587/34587.cpp) |
 | [34588](https://www.acmicpc.net/problem/34588) | Explosive Slabstones Rearrangement | <img alt="Gold 1" src="../assets/15.svg" height="24"> | [C++](./34588/34588.cpp) |
+| [34593](https://www.acmicpc.net/problem/34593) | Gas Station | — | [C++](./34593/34593.cpp) |
+| [34594](https://www.acmicpc.net/problem/34594) | Move Stone | — | [C++](./34594/34594.cpp) |
+| [34595](https://www.acmicpc.net/problem/34595) | Stapler | — | [C++](./34595/34595.cpp) |
 | [34619](https://www.acmicpc.net/problem/34619) | 소대 배정 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [C++](./34619/34619.cpp) |
 | [34622](https://www.acmicpc.net/problem/34622) | 제식 훈련 1 | <img alt="Gold 1" src="../assets/15.svg" height="24"> | [C++](./34622/34622.cpp) |
 | [34643](https://www.acmicpc.net/problem/34643) | Star Guardians | <img alt="Silver 5" src="../assets/6.svg" height="24"> | [C++](./34643/34643.cpp) |

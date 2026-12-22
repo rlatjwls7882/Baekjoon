@@ -8,6 +8,13 @@
 | --- | --- | --- | --- |
 | [28014](https://www.acmicpc.net/problem/28014) | 첨탑 밀어서 부수기 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./28014/28014.java) |
 | [28015](https://www.acmicpc.net/problem/28015) | 영역 색칠 | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./28015/28015.cpp) |
+| [28040](https://www.acmicpc.net/problem/28040) | Asking for Money | — | [C++](./28040/28040.cpp) |
+| [28042](https://www.acmicpc.net/problem/28042) | City Folding | — | [C++](./28042/28042.cpp) |
+| [28043](https://www.acmicpc.net/problem/28043) | Daily Trips | — | [C++](./28043/28043.cpp) |
+| [28044](https://www.acmicpc.net/problem/28044) | Empty Squares | — | [C++](./28044/28044.cpp) |
+| [28047](https://www.acmicpc.net/problem/28047) | Horse Race | — | [C++](./28047/28047.cpp) |
+| [28048](https://www.acmicpc.net/problem/28048) | Italian Calzone &amp; Pasta Corner | — | [C++](./28048/28048.cpp) |
+| [28052](https://www.acmicpc.net/problem/28052) | Maze in Bolt | — | [C++](./28052/28052.cpp) |
 | [28061](https://www.acmicpc.net/problem/28061) | 레몬 따기 | <img alt="Bronze 3" src="../assets/3.svg" height="24"> | [Java](./28061/28061.java) |
 | [28062](https://www.acmicpc.net/problem/28062) | 준석이의 사탕 사기 | <img alt="Bronze 2" src="../assets/4.svg" height="24"> | [Java](./28062/28062.java) |
 | [28063](https://www.acmicpc.net/problem/28063) | 동전 복사 | <img alt="Bronze 1" src="../assets/5.svg" height="24"> | [Java](./28063/28063.java) |
