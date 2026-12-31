@@ -52,3 +52,5 @@
 | [35467](https://www.acmicpc.net/problem/35467) | Swap-LIS | <img alt="Silver 2" src="../assets/9.svg" height="24"> | [C++](./35467/35467.cpp) |
 | [35479](https://www.acmicpc.net/problem/35479) | 루미의 진정한™ 보라색 찾기 2 | <img alt="Bronze 4" src="../assets/2.svg" height="24"> | [C++](./35479/35479.cpp) |
 | [35515](https://www.acmicpc.net/problem/35515) | Good Bye, BOJ! | — | [Text](./35515/35515.txt) |
+| [35554](https://www.acmicpc.net/problem/35554) | 공학융합프로젝트 | — | [C++](./35554/35554.cpp) |
+| [35555](https://www.acmicpc.net/problem/35555) | 아까 확인했는데요? | — | [C++](./35555/35555.cpp) |
